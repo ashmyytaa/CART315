@@ -3,3 +3,10 @@ Today we got introduced to the final prototype. I really liek the conccept. I go
 
 ## 22-11-2026
 I took the past few days to look at inspiration and concepts I can reinmagine for my prototype. I decided I wanted to recreate a kids playground, as I took inspiration from the Squid Games series that I was rewatching with my sibling. I will do a terrain with kids toys and have a color palette that ressembles a kids's aethetic. For the stuck in a loop aspect, I will think about it more, maybe I can do a walking sim where the walking persona is a little child. For the loops, it will have to be with my objects around. 
+
+## 24-11-2026
+I started working on my environnement. I created my terrain and added 3D assets of kids's toys from Adobe Stock. Thee walking sim capsule is the same one as prototype 3 and 4. Will credit my assets at the end of the journal. 
+
+
+## 25-11-2026
+I finalized my terrain with all the main compoenents which are the kids toys. I will now proceed to

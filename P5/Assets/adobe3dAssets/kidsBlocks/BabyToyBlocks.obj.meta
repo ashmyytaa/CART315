@@ -3,7 +3,27 @@ guid: 5b013acdfdfe95246b11e110dd00ec38
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BabyToyBlock_001Mat
+    second: {fileID: 2100000, guid: 5a137b67828e8f44ca21d39446e3ae74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BabyToyBlock_002Mat
+    second: {fileID: 2100000, guid: f318728ab2559444aa5e346bae9c28c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BabyToyBlock_003Mat
+    second: {fileID: 2100000, guid: 9973a19a1877c9b4285874e217fc34c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BabyToyBlock_004Mat
+    second: {fileID: 2100000, guid: 019b1c7b6a6bf4c4aa8b94d1bd102da3, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
