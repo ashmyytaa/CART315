@@ -760,6 +760,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 104057363}
+  - {fileID: 537288545}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -940,7 +941,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -1357,7 +1358,7 @@ GameObject:
   - component: {fileID: 537288544}
   - component: {fileID: 537288543}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: LoopCounter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1405,7 +1406,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1475,11 +1476,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 204854601}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 50, y: 71.71234}
+  m_AnchoredPosition: {x: -1230, y: -648.28766}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &569103917
@@ -1631,7 +1632,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -1731,12 +1732,12 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 51.8, y: 34.3, z: 11.72}
-  m_Center: {x: 11.59, y: 5.8, z: 26.59}
+  m_Size: {x: 41.4, y: 39.6, z: 16.92}
+  m_Center: {x: 20, y: 8.71, z: 4.25}
 --- !u!54 &664596924
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2854,7 +2855,7 @@ MonoBehaviour:
   - {fileID: 664596921}
   - {fileID: 302020688}
   - {fileID: 569103917}
-  loopText: {fileID: 537288543}
+  loopText: {fileID: 104057361}
 --- !u!4 &1243973857
 Transform:
   m_ObjectHideFlags: 0
@@ -3424,4 +3425,3 @@ SceneRoots:
   - {fileID: 569103920}
   - {fileID: 2104770481}
   - {fileID: 1243973857}
-  - {fileID: 537288545}

@@ -26,7 +26,7 @@ public class LoopManager : MonoBehaviour{
             anomalyToys[i].SetActive(i == currentLoop);
         }
 
-        loopText.text = "Loop " + (currentLoop + 1);
+loopText.text = currentLoop.ToString();
     }
 
     public void CheckToy(int toyIndex){
