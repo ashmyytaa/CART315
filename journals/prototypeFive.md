@@ -28,7 +28,7 @@ I did alot of debugging today where I renamed all my files proerly, cleaned up c
 ## 06-12-2026
 Added my final elements on my game. Added ambiant music for the overall background for while playing the game, as well as added a sound for each time the player spawns back to the default position after it catches an anormal toy. 
 
-Also added a message at the end where it says that the user succesfully escaped the loop to indicate that they have espcaped from the loop and have went through all the 4 loops that are composed in the game. This will help the user know when to stop, as the consistent enivronnement, music, toy placement can make it seem that things are infinite. 
+Also added a message at the end where it says that the user succesfully escaped the loop to indicate that they have espcaped from the loop and have went through all the 4 loops that are composed in the game. This will help the user know when to stop, as the consistent enivronnement, music, toy placement can make it seem that things are infinite. Also added more deco objects to make it more polished my kids playground.
 
 
 **External assets used for my game:**
