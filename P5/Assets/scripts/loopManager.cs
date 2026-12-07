@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 
+
 public class LoopManager : MonoBehaviour{
 
     public GameObject player;
@@ -12,6 +13,7 @@ public class LoopManager : MonoBehaviour{
     public TMP_Text loopText;
     public AudioSource soundSource;
     public AudioClip loopSound;
+    public GameObject winText;
 
     private int currentLoop = 0;
     private bool gameFinished = false;
@@ -52,8 +54,9 @@ loopText.text = currentLoop.ToString();
                 foreach (GameObject toy in normalToys){
                     toy.SetActive(true);
                 }
-                loopText.text = "You broke the loop.";
-                return;
+              loopText.text = currentLoop.ToString();
+winText.SetActive(true);
+return;
             }
             UpdateLoop();
         }
