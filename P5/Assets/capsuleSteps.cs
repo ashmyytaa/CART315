@@ -10,8 +10,7 @@ public class CapsuleFootsteps : MonoBehaviour{
     void Start(){
         audioSource = GetComponent<AudioSource>();
         audioSource.loop = true;
-        lastPosition = transform.position;
-    }
+        lastPosition = transform.position;}
 
     void Update(){
         Vector3 movement = transform.position - lastPosition;
@@ -22,13 +21,11 @@ public class CapsuleFootsteps : MonoBehaviour{
 
         if (isMoving){
             if (!audioSource.isPlaying) {
-                audioSource.Play();
-            }
+                audioSource.Play();}
         }
         else{
             if (audioSource.isPlaying){
-                audioSource.Stop();
-            }
+                audioSource.Stop();}
         }
         lastPosition = transform.position;
     }

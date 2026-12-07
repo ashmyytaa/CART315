@@ -8,7 +8,6 @@ public class trigger : MonoBehaviour{
     private void OnTriggerEnter(Collider other){
 
         if (other.GetComponentInParent<PlayerMovement>() != null){
-
             Debug.Log("Touched toy: " + gameObject.name);
             loopManager.CheckToy(toyIndex);
         }
