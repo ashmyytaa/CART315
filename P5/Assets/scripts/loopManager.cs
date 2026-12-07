@@ -10,6 +10,8 @@ public class LoopManager : MonoBehaviour{
     public GameObject[] anomalyToys;
 
     public TMP_Text loopText;
+    public AudioSource soundSource;
+    public AudioClip loopSound;
 
     private int currentLoop = 0;
     private bool gameFinished = false;
@@ -36,6 +38,8 @@ loopText.text = currentLoop.ToString();
         }
 
         if (toyIndex == currentLoop){
+                soundSource.PlayOneShot(loopSound);
+
             currentLoop++;
             if (currentLoop >= anomalyToys.Length){
 
